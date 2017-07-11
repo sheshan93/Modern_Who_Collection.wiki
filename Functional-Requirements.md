@@ -1,7 +1,7 @@
 Users should be able to search the following fields:
 * Title
-*Abstract
-*etc.
+* Abstract
+* etc.
 
 Users should be able to browse by:
 
