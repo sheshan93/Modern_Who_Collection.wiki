@@ -8,4 +8,3 @@ The most important kind of metadata for this collection will be the creators of 
 
 * [Functional Requirements](Functional-Requirements)
 * [Schema](Schema)
-* [Users](Users)
